@@ -11,3 +11,7 @@ Hier sollen Ressourcen gesammelt werden, die sich für Startups anbieten. Gerne 
 ### Amazon AWS Startup Programm & Activate (hinzugefügt von Phillip von **omni**chat)
 * Gebühren werden ganz oder teilweise von Amazon übernommen (IIRC für 1 Jahr)
 * Bewerbung notwendig (zur Dauer kann ich nichts sagen, da ich es noch nicht genutzt habe)
+
+#Print
+##E-Fellows Stipendium
+*bewerbt euch einfach für ein online-Stipendium bei e-fellows. Die nehmen eigentlich jeden. Danach könnt ihr kostenlose Print-Abos ins StartLab bestellen
