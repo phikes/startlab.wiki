@@ -4,7 +4,7 @@ Hier sollen Ressourcen gesammelt werden, die sich für Startups anbieten. Gerne 
 ## Web
 ### GitHub Student Pack (hinzugefügt von Phillip von **omni**chat)
 * viele sehr gute gratis Angebote
-* viele namhaften Partner
+* viele namhafte Partner
 * unter Umständen etwas vorsichtig bei kommerzieller Nutzung sein; vor Allem in einer frühen Phase ist es aber gut nutzbar (Prototypen, Experimente). Ausserdem den RWTH-Bezug gründlich ausformulieren, dann gibt es bei der Bewilligung keine Probleme
 * Bewerbung notwendig (Dauer schwankt stark, bei mir ca. 1-1.5 Monate bis zur Bewilligung)
 
