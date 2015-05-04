@@ -5,3 +5,4 @@ Hier findet ihr organisatorische und weitere Information rund um das StartLab de
 # Inhaltsverzeichnis
 * [[Erste Schritte]]
 * [[Ressourcen für Startups]]
+* [[Ideen für die Zukunft]]
