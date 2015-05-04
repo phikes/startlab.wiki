@@ -12,4 +12,4 @@ Für langfristige Aufgaben, Ressourcen oder Diskussionen nutzen wir dieses GitHu
 In der Küche hängt ein schwarzes Brett, **tragt euch hier in die Telefonliste ein**. Dort findet ihr auch den **Schlüssel zum Müllraum und dem Briefkasten**, sowie das **WLAN-Passwort**.
 
 # Meetingraum reservieren
-Unter [diesem Link](https://startlab.skedda.com/register?key=78ef1ff) könnt ihr, wenn ihr einen Skedda-Account erstellt habt, den Meetingraum reservieren. Bitte reserviert den Raum immer bzw. schaut vor eurem Meeting nach, ob der Raum nicht schon vergeben ist. Die Coaches vom Gründerzentrum werden den Raum ebenfalls nutzen,
+Unter [diesem Link](https://startlab.skedda.com/register?key=78ef1ff) könnt ihr, wenn ihr einen Skedda-Account erstellt habt, den Meetingraum reservieren. Bitte reserviert den Raum immer bzw. schaut vor eurem Meeting nach, ob der Raum nicht schon vergeben ist. Die Coaches vom Gründerzentrum werden den Raum ebenfalls nutzen.
