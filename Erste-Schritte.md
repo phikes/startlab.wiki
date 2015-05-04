@@ -1,4 +1,12 @@
 Hier findet ihr erste Informationen, wenn ihr neu im StartLab seid.
 
+# Philosophie
+Das StartLab lebt von der **Selbstorganisation**, d.h. jeder sollte und muss initiativ mit anpacken. 
+
+Der Boden ist zum Beispiel voller Krümel? Es wäre toll, wenn du es weg saugen kannst auch wenn es jemand anderes verursacht hat. Das Internet funktioniert nicht? Es wäre klasse, wenn du hier einen Issue (Aufgabe) erstellst und vielleicht bei Unitymedia anrufst.
+
 # Schwarzes Brett
 In der Küche hängt ein schwarzes Brett, **tragt euch hier in die Telefonliste ein**. Dort findet ihr auch den **Schlüssel zum Müllraum und dem Briefkasten**, sowie das **WLAN-Passwort**.
+
+# Meetingraum blocken
+Unter [diesem Link](https://startlab.skedda.com/register?key=78ef1ff) könnt ihr, wenn ihr einen Account erstellt habt, den Meetingraum blocken.
